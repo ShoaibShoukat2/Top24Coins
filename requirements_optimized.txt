@@ -1,0 +1,10 @@
+python-binance==1.0.19
+pandas==2.1.4
+numpy==1.26.2
+flask==3.0.0
+flask-socketio==5.3.6
+python-socketio==5.10.0
+python-engineio==4.9.0
+python-dotenv==1.0.0
+requests==2.31.0
+urllib3==2.1.0
